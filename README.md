@@ -13,7 +13,7 @@ Atualmente, muitos orçamentos são realizados manualmente, utilizando calculado
 Esse processo funciona, mas pode:
 
 * consumir tempo;
-* dificultar a organização;
+*  dificultar a organização;
 * gerar inconsistências nos cálculos;
 * dificultar o acompanhamento dos serviços;
 * tornar mudanças no orçamento difíceis de controlar.
