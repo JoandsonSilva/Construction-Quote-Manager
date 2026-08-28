@@ -1,10 +1,10 @@
-# 🧱 Construction Quote Manager
+#  Construction Quote Manager
 
 Sistema web para criação, organização e acompanhamento de orçamentos para profissionais da construção civil.
 
 ---
 
-## 📌 Sobre o projeto
+##  Sobre o projeto
 
 O **Construction Quote Manager** nasceu da observação de um problema real enfrentado por profissionais autônomos da construção civil.
 
@@ -24,7 +24,7 @@ A proposta deste projeto é desenvolver uma aplicação simples e acessível que
 
 ---
 
-## 🎯 Problema identificado
+##  Problema identificado
 
 Durante a criação de um orçamento, o profissional precisa considerar diversas variáveis:
 
@@ -59,7 +59,7 @@ Essas mudanças podem alterar:
 
 ---
 
-## 👷 Usuário principal
+##  Usuário principal
 
 O usuário inicialmente considerado para o projeto é um profissional autônomo da construção civil.
 
@@ -108,7 +108,7 @@ Os cálculos são realizados utilizando principalmente:
 
 ---
 
-## 💵 Formas de cobrança
+##  Formas de cobrança
 
 O profissional trabalha principalmente com dois modelos.
 
@@ -130,9 +130,9 @@ Entretanto, dependendo do serviço, pode ser necessária a contratação de um o
 
 ---
 
-## 💰 Fatores que podem alterar o orçamento
+##  Fatores que podem alterar o orçamento
 
-### 📍 Distância
+###  Distância
 
 Serviços realizados em locais mais distantes podem ter custos adicionais devido a:
 
@@ -143,7 +143,7 @@ Serviços realizados em locais mais distantes podem ter custos adicionais devido
 
 ---
 
-### ⚙️ Complexidade
+###  Complexidade
 
 A complexidade do serviço também pode alterar o valor.
 
@@ -159,7 +159,7 @@ Exemplos:
 
 ---
 
-### 👷 Equipe
+###  Equipe
 
 Alguns serviços podem exigir ajudantes.
 
@@ -186,7 +186,7 @@ R$ 900 de custo com ajudantes
 
 ---
 
-## 🧱 Materiais
+##  Materiais
 
 Existem dois cenários principais.
 
@@ -213,7 +213,7 @@ O profissional não deverá ser responsável por visitar diversas lojas procuran
 
 ---
 
-## 🔄 Mudanças de escopo
+##  Mudanças de escopo
 
 Um dos principais problemas identificados acontece quando o cliente solicita alterações durante a execução.
 
@@ -244,7 +244,7 @@ Uma futura funcionalidade poderá permitir:
 
 ---
 
-## 🧮 Modelo inicial de cálculo
+##  Modelo inicial de cálculo
 
 Não existirá inicialmente uma fórmula única para todos os serviços.
 
@@ -272,7 +272,7 @@ A aplicação deverá funcionar como uma **ferramenta de apoio à decisão**, e 
 
 ---
 
-# 🚀 MVP
+#  MVP
 
 A primeira versão será propositalmente simples.
 
@@ -339,7 +339,7 @@ Aguardando resposta
 
 ---
 
-# 📱 Fluxo da aplicação
+#  Fluxo da aplicação
 
 ```text
 LOGIN
@@ -374,7 +374,7 @@ SALVAR
 
 ---
 
-# 📊 Dashboard
+#  Dashboard
 
 O dashboard poderá apresentar:
 
@@ -425,7 +425,7 @@ Em execução
 
 ---
 
-# 🧱 Estrutura inicial dos dados
+#  Estrutura inicial dos dados
 
 ## User
 
@@ -508,7 +508,7 @@ created_at
 
 ---
 
-# 🛠 Tecnologias planejadas
+#  Tecnologias planejadas
 
 ## Front-end
 
@@ -539,7 +539,7 @@ Possível evolução:
 
 ---
 
-# 🔌 API planejada
+#  API planejada
 
 Exemplos iniciais de endpoints.
 
@@ -587,7 +587,7 @@ DELETE /quotes/{id}
 
 ---
 
-# 📱 Mobile First
+#  Mobile First
 
 Um dos principais requisitos do projeto será a simplicidade.
 
@@ -607,7 +607,7 @@ O objetivo é permitir que o profissional consiga utilizar a aplicação inclusi
 
 ---
 
-# 🧪 Validação com usuário real
+#  Validação com usuário real
 
 O projeto poderá ser testado com um profissional real da construção civil.
 
@@ -625,7 +625,7 @@ O feedback será utilizado para evolução do sistema.
 
 ---
 
-# 🗺 Roadmap
+# Roadmap
 
 ## Fase 1 — Descoberta e planejamento
 
@@ -689,7 +689,7 @@ O feedback será utilizado para evolução do sistema.
 
 ---
 
-# 🔮 Possíveis evoluções
+#  Possíveis evoluções
 
 As funcionalidades abaixo **não fazem parte do MVP inicial**.
 
@@ -718,7 +718,7 @@ Elas poderão ser avaliadas posteriormente.
 
 ---
 
-# 🎓 Objetivos de aprendizado
+#  Objetivos de aprendizado
 
 Além de resolver um problema real, o projeto será utilizado para consolidar conhecimentos em:
 
@@ -743,7 +743,7 @@ Além de resolver um problema real, o projeto será utilizado para consolidar co
 
 ---
 
-# 💡 Motivação
+#  Motivação
 
 Este projeto parte de uma ideia simples:
 
@@ -753,9 +753,9 @@ A proposta é transformar um processo atualmente realizado utilizando experiênc
 
 ---
 
-# 📌 Status
+#  Status
 
-🟡 **Em desenvolvimento — planejamento e levantamento de requisitos.**
+ **Em desenvolvimento — planejamento e levantamento de requisitos.**
 
 ## Próxima etapa
 
@@ -763,7 +763,7 @@ Criar os primeiros wireframes e definir as regras de negócio utilizadas para ca
 
 ---
 
-## 📚 Aprendizados esperados
+##  Aprendizados esperados
 
 Ao final do projeto, a intenção é conseguir explicar não apenas **como o sistema foi desenvolvido**, mas também:
 
